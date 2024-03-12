@@ -21,7 +21,6 @@ The very general synthetic scheme for this series of molecules is shown in schem
 
 Scheme 1: General synthetic scheme of the Brr2 series compounds (Chemistry courtesy: CRO, Piramal Pharma Solution)
 
-At the time of writing (Jan 2023), about 70% of projected compounds (> 150 analogs) have been synthesized and tested, giving a couple of compounds with interesting activity (Fig. 3 & 4).
 
 
 Figure 3: Activity profile of two representative analogs
