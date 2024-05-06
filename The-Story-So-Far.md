@@ -42,6 +42,8 @@ We continue to develop the SAR of this series of compounds to find more potent i
 ## Current status:
 We terminated this campaign due to the following:
 - Lack of clear SAR trend
-- Solubility limitation
+- Solubility limitation and aggregation in assay conditions
 - Lack of antiviral activity
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP30_SARS-CoV-2_nsP13-Helicase_brr2/assets/108078845/1469d989-9573-49d9-824e-cd5a27451000)
 
